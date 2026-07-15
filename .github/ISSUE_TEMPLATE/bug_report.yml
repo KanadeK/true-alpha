@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible TrueAlpha problem.
+title: '[Bug]: '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a problem. Use synthetic or non-sensitive assets only.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Firefox 128 on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the smallest sequence that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: dropdown
+    id: privacy
+    attributes:
+      label: Asset safety
+      options:
+        - I used a synthetic or non-sensitive asset
+        - No image is needed to reproduce this bug
+    validations:
+      required: true

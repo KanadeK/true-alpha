@@ -34,6 +34,7 @@ import {
 const MAX_FILE_SIZE = 25 * 1024 * 1024;
 const MAX_BATCH_SIZE = 100;
 const ANALYSIS_CONCURRENCY = 2;
+const DEFAULT_REPOSITORY_URL = 'https://github.com/KanadeK/true-alpha';
 const REPOSITORY_URL = trustedRepositoryUrl(import.meta.env.VITE_REPOSITORY_URL);
 
 type Theme = 'light' | 'dark';
@@ -627,14 +628,14 @@ export class TrueAlphaApp {
 }
 
 function trustedRepositoryUrl(value: string | undefined): string {
-  if (!value) return 'https://github.com/';
+  if (!value) return DEFAULT_REPOSITORY_URL;
   try {
     const url = new URL(value);
     return url.protocol === 'https:' && url.hostname === 'github.com'
       ? url.href
-      : 'https://github.com/';
+      : DEFAULT_REPOSITORY_URL;
   } catch {
-    return 'https://github.com/';
+    return DEFAULT_REPOSITORY_URL;
   }
 }
 
