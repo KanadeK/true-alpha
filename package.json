@@ -2,7 +2,7 @@
   "name": "true-alpha",
   "version": "0.1.0",
   "description": "Inspect whether PNG assets are truly transparent — locally in your browser.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "scripts": {

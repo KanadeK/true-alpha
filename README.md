@@ -10,7 +10,7 @@
   <p>
     <a href="https://github.com/KanadeK/true-alpha/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KanadeK/true-alpha/actions/workflows/ci.yml/badge.svg" /></a>
     <a href="https://github.com/KanadeK/true-alpha/actions/workflows/pages.yml"><img alt="GitHub Pages" src="https://github.com/KanadeK/true-alpha/actions/workflows/pages.yml/badge.svg" /></a>
-    <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-4c8b62" /></a>
+    <a href="LICENSE"><img alt="MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-4c8b62" /></a>
     <a href="https://github.com/KanadeK/true-alpha/releases/tag/v0.1.0"><img alt="Release v0.1.0" src="https://img.shields.io/badge/release-v0.1.0-4c8b62" /></a>
   </p>
 </div>
@@ -150,4 +150,4 @@ Issues and focused pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTIN
 
 ## License
 
-[MIT](LICENSE) © 2026 TrueAlpha contributors.
+[MITNC-1.0](LICENSE) © 2026 TrueAlpha contributors.
